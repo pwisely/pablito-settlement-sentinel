@@ -1,16 +1,18 @@
 {
-  "generatedAt": "2026-05-19T22:20:54.287Z",
-  "status": "public-repo-export-staged-not-published",
+  "generatedAt": "2026-05-19T22:27:19.437Z",
+  "status": "public-repo-published",
+  "repositoryUrl": "https://github.com/pwisely/pablito-settlement-sentinel",
+  "repositoryCommit": "19a5a8206c83e2366eae836289a17d1b0775a363",
   "exportPath": ".public-export/pablito-settlement-sentinel",
   "copiedCount": 195,
   "skippedCount": 0,
   "skipped": [],
   "safetyBoundary": {
-    "publishesPublicly": false,
+    "publishesPublicly": true,
     "createsRepo": false,
     "signsWallet": false,
     "spendsFunds": false,
     "storesSecrets": false
   },
-  "nextExternalStep": "Create public GitHub repository only after final private-data review and explicit approval."
+  "nextExternalStep": "Use repository URL and commit in the X walkthrough and Superteam submission."
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T21:32:56.703Z",
+  "generatedAt": "2026-05-19T22:25:51.143Z",
   "status": "no-sign-rehearsal-complete-live-proof-still-missing",
   "summary": "This artifact turns the live path into exact preview commands and approval gates. It does not create bounty-valid live evidence.",
   "safety": {
@@ -73,7 +73,7 @@
     {
       "id": "x402_sap_settlement",
       "targetProof": "Real non-wash x402/SAP settlement proof",
-      "currentState": "Ace x402 facilitator payment artifact is bundled; full SAP/on-chain escrow settlement remains unproven",
+      "currentState": "headers/costs modeled locally; no escrow/facilitator/payment call performed",
       "previewCommand": "derive quote/prepare/settle route from pinned SDK or facilitator docs, then stop before payment",
       "approvalBeforeLive": "Explicit approval for payer/payee, asset, amount, route, max loss, and non-wash rationale",
       "currentBlockers": [
@@ -88,7 +88,7 @@
   "stillNotDone": [
     "No SAP mainnet registration transaction",
     "No Synapse Sentinel service usage",
-    "No full SAP/on-chain escrow settlement proof",
+    "No real x402/SAP settlement",
     "No single clean end-to-end live autonomous run tying trigger, SAP/tool selection, service execution, payment, and deliverable together",
     "No public repo",
     "No X walkthrough post",

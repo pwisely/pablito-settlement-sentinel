@@ -43,6 +43,10 @@ const listing = readJsonIfPresent(path.join(docsDir, 'superteam-listing.json'));
 const completionGap = readJsonIfPresent(path.join(proofDir, 'completion-gap.latest.json'));
 const releaseCheck = readJsonIfPresent(path.join(proofDir, 'public-release-check.latest.json'));
 const settlementBundle = readJsonIfPresent(path.join(proofDir, 'settlement-evidence-bundle.latest.json'));
+const sapIdentity = readJsonIfPresent(path.join(proofDir, 'sap-identity-status.latest.json'));
+const e2eLive = readJsonIfPresent(path.join(proofDir, 'end-to-end-live-run.latest.json'));
+const publicSummary = readJsonIfPresent(path.join(root, '.public-export', 'pablito-settlement-sentinel', 'PUBLIC_EXPORT_SUMMARY.json'))
+  || readJsonIfPresent(path.join(root, 'PUBLIC_EXPORT_SUMMARY.json'));
 const sapGate = readJsonIfPresent(path.join(proofDir, 'sap-live-gate.latest.json'));
 const sapReadiness = readJsonIfPresent(path.join(proofDir, 'sap-mainnet-registration-readiness.latest.json'));
 const e2eRunPlan = readJsonIfPresent(path.join(proofDir, 'end-to-end-run-plan.latest.json'));
@@ -50,9 +54,13 @@ const aceProofs = successfulAceServiceProofs();
 const distinctAceServices = [...new Set(aceProofs.map((proof) => proof.serviceId).filter(Boolean))].sort();
 const aceThreeServicesSatisfied = distinctAceServices.length >= 3;
 const acePaymentBundled = settlementBundle?.status === 'partial-live-ace-x402-evidence-bundled';
+const aceOnChainProofCount = settlementBundle?.aceX402Payments?.onChainProofCount || 0;
 const publicExportRedFlagFree = releaseCheck?.redFlagCount === 0;
 const publicRepoStaged = fileExists('.public-export/pablito-settlement-sentinel/PUBLIC_EXPORT_SUMMARY.json');
+const publicRepoPublished = Boolean(publicSummary?.repositoryUrl);
 const categoryDecisionExists = fileExists('proof/category-route-decision.md');
+const sapRegistered = ['registered-live-identity-found', 'sap-identity-visible-in-explorer'].includes(sapIdentity?.status);
+const atomicRunCaptured = e2eLive?.ok === true;
 
 const commonRequirements = {
   listingOpen: status(
@@ -61,11 +69,13 @@ const commonRequirements = {
     'Refresh listing page immediately before final public submission.',
   ),
   publicGithubRepository: status(
-    publicExportRedFlagFree && publicRepoStaged ? 'staged-not-published' : 'not-ready',
-    publicExportRedFlagFree
+    publicRepoPublished ? 'published' : publicExportRedFlagFree && publicRepoStaged ? 'staged-not-published' : 'not-ready',
+    publicRepoPublished
+      ? `Public repository is live: ${publicSummary.repositoryUrl}; commit: ${publicSummary.repositoryCommit || 'unknown'}.`
+      : publicExportRedFlagFree
       ? `Public export is staged with ${releaseCheck.redFlagCount} red flags and ${releaseCheck.placeholderFileCount} placeholder file(s).`
       : 'Public export/release check is missing or not clean.',
-    'Publish the scoped export only after explicit approval; then fill final repo URL and commit hash.',
+    publicRepoPublished ? 'Use repo URL/commit in X walkthrough and Superteam submission.' : 'Publish the scoped export only after explicit approval; then fill final repo URL and commit hash.',
   ),
   xSubmissionPost: status(
     'missing-public-post',
@@ -86,22 +96,30 @@ const commonRequirements = {
 
 const aceCategory = {
   sapMainnetRegistration: status(
-    'missing-live-proof',
-    sapReadiness
+    sapRegistered ? 'satisfied-live-proof' : 'missing-live-proof',
+    sapRegistered
+      ? `SAP registration transaction captured: ${sapIdentity.liveRegistration?.signature || 'see proof/sap-registration.live.latest.json'}.`
+      : sapReadiness
       ? `Readiness packet exists for program ${sapGate?.sdk?.programAddress || 'unknown'} and wallet ${sapGate?.candidateWallet || 'unknown'}; no provider connection or transaction evidence yet.`
       : sapGate
         ? `No-sign plan exists for program ${sapGate.sdk?.programAddress || 'unknown'} and wallet ${sapGate.candidateWallet || 'unknown'}.`
         : 'No SAP live gate plan found.',
-    sapReadiness
+    sapRegistered
+      ? 'Attach proof/sap-registration.live.latest.json and proof/sap-identity-status.latest.json; keep refreshing Explorer indexing snapshots.'
+      : sapReadiness
       ? 'Use proof/sap-mainnet-registration-approval.draft.md for the next controlled no-send provider-preview gate.'
       : 'Run a controlled SAP mainnet registration preview, then execute only after exact approval for wallet/sign/fee/send.',
   ),
   completeAutomatedWorkflow: status(
-    'partial-live-proof-needs-single-run',
-    e2eRunPlan
+    atomicRunCaptured ? 'satisfied-live-proof' : 'partial-live-proof-needs-single-run',
+    atomicRunCaptured
+      ? `Atomic live run captured: ${e2eLive.requestId || 'see proof/end-to-end-live-run.latest.json'}.`
+      : e2eRunPlan
       ? 'Dry-run proves the shape; separate Ace service/x402 proofs exist; the atomic run plan now specifies the one request-id-scoped proof still needed.'
       : 'Dry-run proves the shape; live Ace service proofs and x402 artifact exist separately. The exact listing asks for trigger -> execution -> payment without manual input.',
-    e2eRunPlan
+    atomicRunCaptured
+      ? 'Attach proof/end-to-end-live-run.latest.json and public deliverable hash.'
+      : e2eRunPlan
       ? 'Use proof/end-to-end-run-approval.draft.md after SAP preview/registration approval to capture one clean live/autonomous run.'
       : 'Capture one clean live/autonomous run log tying trigger, tool/SAP selection, Ace service execution, and payment artifact together.',
   ),
@@ -111,11 +129,13 @@ const aceCategory = {
     'Do not publish account details; cite service proof summaries only.',
   ),
   x402AceFacilitatorWithSynapseRpc: status(
-    acePaymentBundled ? 'partial-live-proof' : 'missing-live-proof',
-    acePaymentBundled
-      ? 'Ace x402 payment artifact exists with Base transaction and order state; Synapse RPC linkage still needs clearer evidence for the exact wording.'
+    aceOnChainProofCount >= 3 ? 'satisfied-three-base-proofs' : acePaymentBundled ? 'partial-live-proof' : 'missing-live-proof',
+    aceOnChainProofCount >= 3
+      ? `Three Ace x402 Base payment proofs captured; SAP identity is ${sapRegistered ? 'registered' : 'not yet registered'}.`
+      : acePaymentBundled
+      ? 'Ace x402 payment artifact exists with Base transaction and order state; more proof is needed before claiming three on-chain proofs.'
       : 'No bundled Ace x402 artifact found.',
-    'Produce a final end-to-end evidence file that explains where Synapse/SAP/RPC participated, or get sponsor confirmation that Ace facilitator proof is sufficient.',
+    aceOnChainProofCount >= 3 ? 'Attach proof/ace-x402-onchain-batch.latest.json.' : 'Capture the remaining legitimate low-cost Ace x402 proofs.',
   ),
   threeDistinctAceServices: status(
     aceThreeServicesSatisfied ? 'satisfied' : 'missing',
@@ -199,13 +219,13 @@ const summary = {
   generalCategory,
   submissionPackage,
   minimalRemainingForStrongAceSubmission: [
-    'SAP mainnet registration proof.',
-    'One clean end-to-end autonomous run tying trigger, SAP/tool selection, Ace service execution, and x402 payment evidence.',
-    'Clear Synapse/SAP/RPC linkage explanation for the Ace facilitator path, or sponsor confirmation that current Ace facilitator evidence is sufficient.',
-    'Public GitHub repo from the red-flag-free export.',
+    sapRegistered ? null : 'SAP mainnet registration proof.',
+    atomicRunCaptured ? null : 'One clean end-to-end autonomous run tying trigger, SAP/tool selection, Ace service execution, and x402 payment evidence.',
+    aceOnChainProofCount >= 3 ? null : 'Clear Synapse/SAP/RPC linkage explanation for the Ace facilitator path, or sponsor confirmation that current Ace facilitator evidence is sufficient.',
+    publicRepoPublished ? null : 'Public GitHub repo from the red-flag-free export.',
     'Approved X walkthrough post with required tags/category/repo/demo.',
     'Final Superteam submission through the approved public route.',
-  ],
+  ].filter(Boolean),
 };
 
 fs.mkdirSync(proofDir, { recursive: true });

@@ -94,21 +94,28 @@ function walk(dir, base = dir) {
 }
 
 function writeSummary(copied, skipped) {
+  const repositoryUrl = process.env.PUBLIC_REPOSITORY_URL || '';
+  const repositoryCommit = process.env.PUBLIC_REPOSITORY_COMMIT || '';
+  const published = Boolean(repositoryUrl);
   const summary = {
     generatedAt: new Date().toISOString(),
-    status: 'public-repo-export-staged-not-published',
+    status: published ? 'public-repo-published' : 'public-repo-export-staged-not-published',
+    repositoryUrl: repositoryUrl || null,
+    repositoryCommit: repositoryCommit || null,
     exportPath: '.public-export/pablito-settlement-sentinel',
     copiedCount: copied.length,
     skippedCount: skipped.length,
     skipped,
     safetyBoundary: {
-      publishesPublicly: false,
+      publishesPublicly: published,
       createsRepo: false,
       signsWallet: false,
       spendsFunds: false,
       storesSecrets: false,
     },
-    nextExternalStep: 'Create public GitHub repository only after final private-data review and explicit approval.',
+    nextExternalStep: published
+      ? 'Use repository URL and commit in the X walkthrough and Superteam submission.'
+      : 'Create public GitHub repository only after final private-data review and explicit approval.',
   };
   fs.writeFileSync(
     path.join(exportRoot, 'PUBLIC_EXPORT_SUMMARY.json'),

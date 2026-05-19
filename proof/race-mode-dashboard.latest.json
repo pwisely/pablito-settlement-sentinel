@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T21:33:00.921Z",
+  "generatedAt": "2026-05-19T22:25:53.096Z",
   "status": "race-mode-needed-asap",
   "premise": "This is ranked by real usage/activity. Qualifying is not enough; the strongest path is to get live, public, and legitimately active quickly.",
   "deadline": {
@@ -8,21 +8,21 @@
     "note": "Refresh the live listing before final submission."
   },
   "currentReadiness": {
-    "competitivePercent": 73,
+    "competitivePercent": 70,
     "publicExportRedFlags": 0,
     "publicExportPlaceholderFiles": 0,
     "aceCategory": {
       "sapMainnetRegistration": {
-        "status": "missing-live-proof",
+        "status": "satisfied-live-proof",
         "required": true,
-        "evidence": "Readiness packet exists for program SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ and wallet HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj; no provider connection or transaction evidence yet.",
-        "nextAction": "Use proof/sap-mainnet-registration-approval.draft.md for the next controlled no-send provider-preview gate."
+        "evidence": "SAP registration transaction captured: 33mbTuPhn31CXNC1XAViiCHFqXZFohiUGr8uzhXrHSSkEhKdwDidV65NHEo6uCod1fa7nLgmqw557bHRgzLU9jxN.",
+        "nextAction": "Attach proof/sap-registration.live.latest.json and proof/sap-identity-status.latest.json; keep refreshing Explorer indexing snapshots."
       },
       "completeAutomatedWorkflow": {
-        "status": "partial-live-proof-needs-single-run",
+        "status": "satisfied-live-proof",
         "required": true,
-        "evidence": "Dry-run proves the shape; separate Ace service/x402 proofs exist; the atomic run plan now specifies the one request-id-scoped proof still needed.",
-        "nextAction": "Use proof/end-to-end-run-approval.draft.md after SAP preview/registration approval to capture one clean live/autonomous run."
+        "evidence": "Atomic live run captured: oobe-ace-live-run-20260519T221510Z.",
+        "nextAction": "Attach proof/end-to-end-live-run.latest.json and public deliverable hash."
       },
       "aceAccount": {
         "status": "functionally-satisfied-private-account-not-published",
@@ -31,10 +31,10 @@
         "nextAction": "Do not publish account details; cite service proof summaries only."
       },
       "x402AceFacilitatorWithSynapseRpc": {
-        "status": "partial-live-proof",
+        "status": "satisfied-three-base-proofs",
         "required": true,
-        "evidence": "Ace x402 payment artifact exists with Base transaction and order state; Synapse RPC linkage still needs clearer evidence for the exact wording.",
-        "nextAction": "Produce a final end-to-end evidence file that explains where Synapse/SAP/RPC participated, or get sponsor confirmation that Ace facilitator proof is sufficient."
+        "evidence": "Three Ace x402 Base payment proofs captured; SAP identity is registered.",
+        "nextAction": "Attach proof/ace-x402-onchain-batch.latest.json."
       },
       "threeDistinctAceServices": {
         "status": "satisfied",

@@ -1,6 +1,6 @@
 # OOBE x Ace Finalization Dashboard
 
-Generated: 2026-05-19T22:20:43.514Z
+Generated: 2026-05-19T22:26:37.856Z
 
 Verdict: **not-final-yet**
 
@@ -16,7 +16,7 @@ Strongest route: **Ace Data Cloud Usage category**
 
 ## Readiness
 
-- Competitive score: 73%
+- Competitive score: 70%
 - Public export ready: true
 - Release scan: 0 red flags, 0 placeholder files
 - Ace service count: 15
@@ -24,7 +24,7 @@ Strongest route: **Ace Data Cloud Usage category**
 - Ace x402 on-chain proof count: 3/3
 - SAP mainnet identity captured: true
 - Atomic live run captured: true
-- Public repo published: false
+- Public repo published: true
 - X walkthrough posted: false
 - Superteam submitted: false
 
@@ -38,7 +38,7 @@ Strongest route: **Ace Data Cloud Usage category**
 | Three Ace x402 on-chain proofs | captured | no | Attach the bundled on-chain proof list to the submission. |
 | SAP mainnet identity | registered | no | Keep SAP transaction/PDA proof attached; keep refreshing explorer/API search until it indexes. |
 | Single atomic live run | captured | no | Review end-to-end-live-run.20260519T221510Z.json and re-run publication checks. |
-| Public GitHub repo | not-published | yes | Create public repo only after explicit approval; publish only the scoped export. |
+| Public GitHub repo | published | no | Fill the final repo URL and commit hash in submission drafts. |
 | X walkthrough | draft-only | yes | Post only after public repo and final proof links are accurate and approved. |
 | Superteam final submission | not-submitted | yes | Submit after repo, X walkthrough, and final evidence are ready and approved. |
 
@@ -46,7 +46,7 @@ Strongest route: **Ace Data Cloud Usage category**
 
 1. Refresh read-only public URL/SAP identity snapshots.
 2. Keep the three Ace x402 Base transaction proofs attached; do not create more payment volume unless the usage campaign has an explicit budget.
-3. Publish the red-flag-free scoped public GitHub export and record its repo URL/commit hash.
+3. Keep the public GitHub repo URL and commit hash attached to all final submission copy.
 4. Keep SAP mainnet registration transaction/PDA proof attached; refresh explorer/API indexing snapshots.
 5. Keep the atomic live run end-to-end-live-run.20260519T221510Z.json and deliverable hash attached to the proof bundle.
 6. Post the X walkthrough with repo/proof links and required tags.

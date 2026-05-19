@@ -1,7 +1,7 @@
 {
   "status": "draft-only-not-live",
   "warning": "Public-safe metadata draft only. This is not SAP mainnet registration evidence and not a completed bounty submission.",
-  "generatedAt": "2026-05-19T21:32:54.773Z",
+  "generatedAt": "2026-05-19T22:25:50.189Z",
   "agent": {
     "name": "Pablito Settlement Sentinel",
     "description": "Autonomous workflow sentinel: discovers workflow-analysis tools, executes a bounded AI classification task, and produces x402/SAP settlement proof. Demo-safe; no private data.",
@@ -50,8 +50,8 @@
       "payer": "0x122c67ad0DD3bA27bfCaCcCD9aFd9c3fd99216Fa",
       "network": "base",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-      "amountAtomic": "1330000",
-      "transaction": "0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243",
+      "amountAtomic": "950000",
+      "transaction": "0x456b10aaec7e5242c3210dc8d190c388547395629f27224b19a31b0cb73329f0",
       "proofFile": "proof/ace-x402-live-payment.latest.json",
       "orderApiEvidenceFile": "proof/ace-order-evidence.latest.json",
       "orderApiEvidenceStatus": "captured-ace-order-api-evidence",

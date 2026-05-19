@@ -13,7 +13,7 @@ This bounty is ranked by real usage/activity. Minimum compliance is not enough. 
 
 ## Current score
 
-- Competitive readiness: 73%
+- Competitive readiness: 70%
 - Public export red flags: 0
 - Placeholder files: 0
 

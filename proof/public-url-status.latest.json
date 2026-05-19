@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T22:20:44.322Z",
+  "generatedAt": "2026-05-19T22:27:00.900Z",
   "status": "all-public-urls-readable",
   "safety": {
     "readOnly": true,
@@ -18,7 +18,7 @@
       "contentType": "application/json",
       "bytes": 2688,
       "sha256": "635bd222be5bb062221d6ce1fda91358e5a725ce30374bba2833c7fcc6e741b6",
-      "latencyMs": 113,
+      "latencyMs": 110,
       "jsonSummary": {
         "type": "object",
         "topLevelKeys": [
@@ -43,7 +43,7 @@
       "contentType": "application/json",
       "bytes": 1691,
       "sha256": "ef690a16b6c2d6e9a3b0d0709d7d197ab5bfae63f27d7434bde60112a6f3cbc0",
-      "latencyMs": 10,
+      "latencyMs": 16,
       "jsonSummary": {
         "type": "object",
         "topLevelKeys": [
@@ -66,9 +66,9 @@
       "ok": true,
       "httpStatus": 200,
       "contentType": "text/html",
-      "bytes": 7385,
-      "sha256": "9611861915d5724f2dcf5d0907ba7afdf9b9cd8f926759392dca3c3262b01674",
-      "latencyMs": 6,
+      "bytes": 7479,
+      "sha256": "0e4da04383e4291e92d6379ad08b3c1dea111e27aaf78695b8d9ecff21091eb0",
+      "latencyMs": 10,
       "jsonSummary": null,
       "jsonError": null,
       "expectedTextPresent": true,
@@ -80,8 +80,8 @@
       "ok": true,
       "httpStatus": 200,
       "contentType": "text/html",
-      "bytes": 7385,
-      "sha256": "9611861915d5724f2dcf5d0907ba7afdf9b9cd8f926759392dca3c3262b01674",
+      "bytes": 7479,
+      "sha256": "0e4da04383e4291e92d6379ad08b3c1dea111e27aaf78695b8d9ecff21091eb0",
       "latencyMs": 4,
       "jsonSummary": null,
       "jsonError": null,

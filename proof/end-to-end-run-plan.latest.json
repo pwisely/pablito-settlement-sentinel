@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T21:32:57.923Z",
+  "generatedAt": "2026-05-19T22:25:51.791Z",
   "status": "ready-to-request-controlled-live-run-after-sap-preview",
   "bountyValidity": "not a live-run proof; this is the exact plan for the missing atomic workflow evidence",
   "safety": {
@@ -64,9 +64,9 @@
       ]
     },
     "acePayment": {
-      "status": "partial-live-ace-x402-payment-captured",
-      "evidenceFile": "proof/settlement-evidence-bundle.latest.json",
-      "transaction": "0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243",
+      "status": "missing",
+      "evidenceFile": null,
+      "transaction": "0x456b10aaec7e5242c3210dc8d190c388547395629f27224b19a31b0cb73329f0",
       "orderState": "Finished"
     }
   },
@@ -88,7 +88,7 @@
       "Write one final live-run evidence JSON that links every proof file, amount, service id, timestamp, and deliverable hash.",
       "Run public release checks again before any repo/X/Superteam action."
     ],
-    "preferredCostMode": "reuse-existing-approved-Ace-x402-payment-artifact-if-accepted",
+    "preferredCostMode": "new-minimal-approved-x402-payment",
     "maxCostModeNote": "No max cost is approved here. Any new service call, payment, or signature needs a separate explicit cap."
   },
   "approvalRequiredBeforeAtomicRun": [

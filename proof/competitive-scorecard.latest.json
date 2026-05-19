@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-05-19T21:33:00.345Z",
+  "generatedAt": "2026-05-19T22:25:52.695Z",
   "status": "competitive-not-yet-winner-grade",
   "category": "Ace Data Cloud Usage primary",
   "premise": "This is a ranked bounty, not an equal split. Minimum requirements qualify; winner-grade proof needs real usage, clarity, autonomy, and legitimate activity.",
   "score": {
-    "total": 29,
+    "total": 28,
     "max": 40,
-    "percent": 73
+    "percent": 70
   },
   "dimensions": [
     {
@@ -19,7 +19,7 @@
     {
       "id": "real_usage",
       "label": "Real usage / non-wash proof",
-      "status": "good",
+      "status": "partial",
       "evidence": "Ace x402 payment artifact plus distinct Ace API proofs exist, but they are not yet bound to one request id.",
       "upgrade": "Capture a single end-to-end run tying one trigger to service calls, payment artifact, and deliverable hash."
     },

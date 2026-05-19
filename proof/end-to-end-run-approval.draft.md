@@ -10,7 +10,7 @@ Capture the missing atomic workflow proof for the OOBE x Ace bounty: trigger -> 
 
 - **SAP:** ready for controlled no-send preview, but no mainnet identity proof yet.
 - **Ace services:** captured 15 distinct services: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation.
-- **Ace x402 payment:** captured Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243 with order state Finished.
+- **Ace x402 payment:** not captured.
 
 ## Why this is still needed
 

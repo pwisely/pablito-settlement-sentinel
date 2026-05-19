@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T22:20:43.514Z",
+  "generatedAt": "2026-05-19T22:26:37.856Z",
   "listing": {
     "title": "Autonomous Agent Bounty: OOBE x Ace Data Cloud",
     "url": "https://superteam.fun/earn/listing/autonomous-agent-bounty-oobe-ace-data-cloud/",
@@ -11,7 +11,7 @@
   "currentVerdict": "not-final-yet",
   "strongestRoute": "Ace Data Cloud Usage category",
   "readiness": {
-    "competitivePercent": 73,
+    "competitivePercent": 70,
     "publicExportReady": true,
     "releaseRedFlags": 0,
     "releasePlaceholderFiles": 0,
@@ -22,7 +22,7 @@
     "aceX402ThreeOnChainCaptured": true,
     "sapMainnetIdentityCaptured": true,
     "atomicLiveRunCaptured": true,
-    "publicRepoPublished": false,
+    "publicRepoPublished": true,
     "xWalkthroughPosted": false,
     "superteamSubmitted": false,
     "publicMetadataReachable": "all-public-urls-readable",
@@ -100,9 +100,9 @@
     {
       "id": "github_publication",
       "label": "Public GitHub repo",
-      "status": "not-published",
-      "approvalRequired": true,
-      "nextAction": "Create public repo only after explicit approval; publish only the scoped export.",
+      "status": "published",
+      "approvalRequired": false,
+      "nextAction": "Fill the final repo URL and commit hash in submission drafts.",
       "evidence": [
         ".public-export/pablito-settlement-sentinel"
       ]
@@ -129,14 +129,13 @@
     }
   ],
   "criticalMissing": [
-    "github_publication",
     "x_walkthrough",
     "superteam_submission"
   ],
   "nextMoveOrder": [
     "Refresh read-only public URL/SAP identity snapshots.",
     "Keep the three Ace x402 Base transaction proofs attached; do not create more payment volume unless the usage campaign has an explicit budget.",
-    "Publish the red-flag-free scoped public GitHub export and record its repo URL/commit hash.",
+    "Keep the public GitHub repo URL and commit hash attached to all final submission copy.",
     "Keep SAP mainnet registration transaction/PDA proof attached; refresh explorer/API indexing snapshots.",
     "Keep the atomic live run end-to-end-live-run.20260519T221510Z.json and deliverable hash attached to the proof bundle.",
     "Post the X walkthrough with repo/proof links and required tags.",

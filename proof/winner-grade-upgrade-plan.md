@@ -42,7 +42,7 @@ Do not chase "every API" for its own sake. Broad integrations only help if they 
 
 ## Current score
 
-Competitive readiness: **73%**.
+Competitive readiness: **70%**.
 
 Top upgrades:
 

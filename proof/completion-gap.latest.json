@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T21:32:58.826Z",
+  "generatedAt": "2026-05-19T22:25:52.103Z",
   "overallStatus": "prep-advanced-live-completion-still-gated",
   "readyNow": [
     "local dry-run proof",
@@ -8,9 +8,9 @@
     "read-only Synapse Explorer snapshot captured for before/after SAP registration proof",
     "no-sign live-path rehearsal packet",
     "atomic end-to-end live-run plan generated",
-    "Ace x402 payment artifact recorded for one order: HTTP 200, state Finished, Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243",
+    "Ace x402 payment artifact recorded for one order: HTTP 200, state Finished, Base transaction 0x456b10aaec7e5242c3210dc8d190c388547395629f27224b19a31b0cb73329f0",
     "gated Ace x402 live-payment helper installed with managed CDP signer path and approval appr_20260518022742_wg7log",
-    "reviewer-facing settlement evidence bundle ties the approved Ace x402 artifact to Ace service proofs",
+    "settlement evidence bundle writer installed; run npm run proof:settlement-bundle",
     "public-safe metadata/x402 drafts",
     "reviewer index",
     "risk register",
@@ -57,7 +57,7 @@
     {
       "id": "ace_services",
       "requirement": "At least 3 distinct Ace Data Cloud services if pursuing Ace category",
-      "currentEvidence": "One Ace order has an x402 payment artifact: HTTP 200, order state Finished, Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243. GET-order evidence status: blocked by Ace HTTP 500. Distinct Ace API service proofs captured: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation. Earlier failed service-proof attempts retained for audit: flux-image-generation:404, flux-image-generation:500, gemini_chat:401, kling-video-generation:404, localization-translate:404, nano-banana-image-generation:404, openai-embeddings:504, openai_chat:401, seedream-image-generation:404, serp-google-search:400, serp_google:400, serp_google:401, short-url:404, sora-video-generation:404, sora-video-generation:500, suno-music-generation:404, veo-video-generation:404.",
+      "currentEvidence": "One Ace order has an x402 payment artifact: HTTP 200, order state Finished, Base transaction 0x456b10aaec7e5242c3210dc8d190c388547395629f27224b19a31b0cb73329f0. GET-order evidence status: blocked by Ace HTTP 500. Distinct Ace API service proofs captured: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation. Earlier failed service-proof attempts retained for audit: flux-image-generation:404, flux-image-generation:500, gemini_chat:401, kling-video-generation:404, localization-translate:404, nano-banana-image-generation:404, openai-embeddings:504, openai_chat:401, seedream-image-generation:404, serp-google-search:400, serp_google:400, serp_google:401, short-url:404, sora-video-generation:404, sora-video-generation:500, suno-music-generation:404, veo-video-generation:404.",
       "status": "live-proof-captured",
       "nextAction": "Ace category service usage proof is captured. Keep the public-safe proof archives, cite the three successful services, and only run more Ace calls if the sponsor asks for paid-order evidence per service.",
       "approvalNeeded": false
@@ -73,9 +73,9 @@
     {
       "id": "settlement",
       "requirement": "Real non-wash x402/SAP settlement or Ace facilitator evidence",
-      "currentEvidence": "Ace x402 payment artifact exists with HTTP 200, payment response header present, order state Finished, and Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243. A reviewer-facing settlement evidence bundle now ties this artifact to Ace service usage proof.",
-      "status": "partial-live-proof-bundled",
-      "nextAction": "Use proof/settlement-evidence-bundle.latest.json as the public-safe citation point, then repeat/extend only where the bounty route requires it.",
+      "currentEvidence": "Ace x402 payment artifact exists with HTTP 200, payment response header present, order state Finished, and Base transaction 0x456b10aaec7e5242c3210dc8d190c388547395629f27224b19a31b0cb73329f0. The documented GET-order verification endpoint returned 500 in the latest capture attempt.",
+      "status": "partial-live-proof",
+      "nextAction": "Save the service output proof, connect the stored receipt/order fields to the public evidence packet, and repeat/extend only where the bounty route requires it.",
       "approvalNeeded": true
     },
     {

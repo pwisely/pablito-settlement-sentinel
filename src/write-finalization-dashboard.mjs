@@ -30,7 +30,7 @@ function newestArchivedEndToEndRun() {
 }
 
 function publicRepoUrl() {
-  const draft = readJsonIfPresent('PUBLIC_EXPORT_SUMMARY.json') || readJsonIfPresent('.public-export/pablito-settlement-sentinel/PUBLIC_EXPORT_SUMMARY.json');
+  const draft = readJsonIfPresent('.public-export/pablito-settlement-sentinel/PUBLIC_EXPORT_SUMMARY.json') || readJsonIfPresent('PUBLIC_EXPORT_SUMMARY.json');
   return draft?.repositoryUrl || null;
 }
 

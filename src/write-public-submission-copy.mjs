@@ -20,10 +20,15 @@ const scorecard = readJsonIfPresent(path.join(proofDir, 'competitive-scorecard.l
 const settlement = readJsonIfPresent(path.join(proofDir, 'settlement-evidence-bundle.latest.json'));
 const sapIdentity = readJsonIfPresent(path.join(proofDir, 'sap-identity-status.latest.json'));
 const e2eLive = readJsonIfPresent(path.join(proofDir, 'end-to-end-live-run.latest.json'));
+const publicSummary = readJsonIfPresent(path.join(root, '.public-export', 'pablito-settlement-sentinel', 'PUBLIC_EXPORT_SUMMARY.json'))
+  || readJsonIfPresent(path.join(root, 'PUBLIC_EXPORT_SUMMARY.json'));
 const aceServices = settlement?.aceServiceUsage?.distinctServiceIds || [];
 const tx = settlement?.aceX402Payment?.transaction || 'pending';
 const sapTx = sapIdentity?.liveRegistration?.signature || 'pending';
 const atomicRequestId = e2eLive?.requestId || 'pending';
+const repoUrl = publicSummary?.repositoryUrl || 'pending public URL';
+const commitHash = publicSummary?.repositoryCommit || 'pending commit hash';
+const proofPageUrl = 'https://wiselyenterprisesllc.com/oobe-ace/proof';
 
 const xDraft = `# X Walkthrough Draft
 
@@ -37,48 +42,36 @@ Pablito Settlement Sentinel for the OOBE x Ace Data Cloud autonomous agent bount
 
 Category: Ace Data Cloud Usage.
 
-The goal is not a toy demo. It is a proof trail: trigger -> tool choice -> Ace service execution -> payment evidence -> deliverable.
+Autonomous proof trail: trigger -> SAP/tool choice -> Ace service execution -> x402 payment evidence -> deliverable receipt.
+
+Repo: ${repoUrl}
 
 2/
-What is already captured:
-
-- Ace services: ${aceServices.join(', ') || 'pending'}
-- Ace x402 payment artifacts: ${settlement?.aceX402Payments?.onChainProofCount || 0}/3 Base proofs
-- SAP mainnet identity tx: ${sapTx}
-- Atomic run request id: ${atomicRequestId}
-- Example Base transaction: ${tx}
-- scoped public-safe proof package
-
-Not claiming yet:
-- reward won
-- final Superteam submission
+Live proof captured:
+${aceServices.length} Ace service summaries.
+${settlement?.aceX402Payments?.onChainProofCount || 0}/3 Base x402 payment proofs.
+SAP mainnet identity registered.
+Atomic run: ${atomicRequestId}.
 
 3/
-The useful bit: every run needs a receipt.
+The useful bit: every run needs a receipt. Not "the agent did a thing, trust me."
 
-Not "the agent did a thing, trust me."
-
-More like:
-request id, service ids, why those tools, payment evidence, deliverable hash, and a public-safe reviewer trail.
+Request id, services selected, payment evidence, deliverable hash, and a reviewer trail.
 
 4/
-Proof map after public repo is live:
+Proof page:
+${proofPageUrl}
 
-- reviewer index
-- settlement evidence bundle
-- competitive scorecard
-- atomic live-run evidence
-- public proof page
+SAP tx:
+${sapTx}
+
+Example Base x402 tx:
+${tx}
 
 5/
-Built to avoid the easy failure mode:
+Built to avoid the easy failure mode: no fake volume, no private data, no random API spam, no claim bigger than the evidence.
 
-No fake volume.
-No private data.
-No random API spam.
-No claim bigger than the evidence.
-
-An agent should leave bootprints, not fog.
+Pablito is a little New Mexico conquistador-clerk reborn in silicon. He checks the ledger before he rides.
 
 @OOBEonSol @AceDataCloud
 \`\`\`
@@ -137,14 +130,15 @@ Current competitive readiness score: ${scorecard?.score?.percent ?? 'pending'}%.
 
 ## Evidence Links To Fill After Publication
 
-- Repository: pending public URL
-- Commit: pending commit hash
-- Public export summary: pending public URL path
-- Reviewer index: pending public URL path
-- Competitive scorecard: pending public URL path
-- Settlement evidence bundle: pending public URL path
-- Ace x402 artifact: pending public URL path
-- Ace service proof files: pending public URL paths
+- Repository: ${repoUrl}
+- Commit: ${commitHash}
+- Public proof page: ${proofPageUrl}
+- Public export summary: ${repoUrl}/blob/main/PUBLIC_EXPORT_SUMMARY.json
+- Reviewer index: ${repoUrl}/blob/main/proof/reviewer-index.md
+- Competitive scorecard: ${repoUrl}/blob/main/proof/competitive-scorecard.latest.json
+- Settlement evidence bundle: ${repoUrl}/blob/main/proof/settlement-evidence-bundle.latest.json
+- Ace x402 artifact: ${repoUrl}/blob/main/proof/ace-x402-onchain-batch.latest.json
+- Ace service proof files: ${repoUrl}/tree/main/proof
 - SAP registration evidence: ${sapTx}
 - Atomic live-run evidence: ${atomicRequestId}
 - Demo/walkthrough: pending approved X or video URL

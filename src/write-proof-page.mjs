@@ -31,6 +31,8 @@ const e2ePlan = readJsonIfPresent(path.join(proofDir, 'end-to-end-run-plan.lates
 const e2eLive = readJsonIfPresent(path.join(proofDir, 'end-to-end-live-run.latest.json'));
 const sapIdentity = readJsonIfPresent(path.join(proofDir, 'sap-identity-status.latest.json'));
 const release = readJsonIfPresent(path.join(proofDir, 'public-release-check.latest.json'));
+const publicSummary = readJsonIfPresent(path.join(root, '.public-export', 'pablito-settlement-sentinel', 'PUBLIC_EXPORT_SUMMARY.json'))
+  || readJsonIfPresent(path.join(root, 'PUBLIC_EXPORT_SUMMARY.json'));
 
 const aceServices = settlement?.aceServiceUsage?.distinctServiceIds || [];
 const tx = settlement?.aceX402Payment?.transaction || 'pending';
@@ -149,6 +151,7 @@ const html = `<!doctype html>
     <ul>
       <li><a href="/oobe-ace/pablito-settlement-sentinel.metadata.json">Agent metadata JSON</a></li>
       <li><a href="/.well-known/x402/pablito-settlement-sentinel.json">x402 resource JSON</a></li>
+      ${publicSummary?.repositoryUrl ? `<li><a href="${escapeHtml(publicSummary.repositoryUrl)}">Public GitHub repository</a></li>` : ''}
       ${e2eLive?.deliverable?.file ? `<li><a href="/oobe-ace/deliverables/${escapeHtml(path.basename(e2eLive.deliverable.file))}">Atomic run deliverable JSON</a></li>` : ''}
     </ul>
 
@@ -156,7 +159,7 @@ const html = `<!doctype html>
     <ul>
       ${sapIdentity?.status === 'registered-live-identity-found' ? '<li>Synapse Explorer search indexing is still catching up; transaction/PDA proof is captured.</li>' : '<li>SAP mainnet registration transaction and post-registration Explorer/API proof.</li>'}
       ${e2eLive?.ok === true ? '<li>Atomic live run captured; keep its request id and deliverable hash attached.</li>' : '<li>One request-id-scoped atomic live run tying trigger, tool selection, Ace execution, payment evidence, and deliverable hash.</li>'}
-      <li>Public GitHub repository and X walkthrough after final private-data and claim review.</li>
+      ${publicSummary?.repositoryUrl ? '<li>Public GitHub repository is live; next gate is the X walkthrough post.</li>' : '<li>Public GitHub repository and X walkthrough after final private-data and claim review.</li>'}
       <li>Final Superteam submission after explicit approval.</li>
     </ul>
   </main>

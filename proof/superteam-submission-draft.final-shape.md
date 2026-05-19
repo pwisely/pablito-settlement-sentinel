@@ -26,7 +26,7 @@ This is a ranked bounty, not an equal split. The submission is designed around j
 - a request-id-scoped atomic run shape,
 - public-safe evidence files that separate dry-run scaffolding from live artifacts.
 
-Current competitive readiness score: 73%.
+Current competitive readiness score: 70%.
 
 ## What The Repo Demonstrates
 
@@ -41,14 +41,15 @@ Current competitive readiness score: 73%.
 
 ## Evidence Links To Fill After Publication
 
-- Repository: pending public URL
-- Commit: pending commit hash
-- Public export summary: pending public URL path
-- Reviewer index: pending public URL path
-- Competitive scorecard: pending public URL path
-- Settlement evidence bundle: pending public URL path
-- Ace x402 artifact: pending public URL path
-- Ace service proof files: pending public URL paths
+- Repository: https://github.com/pwisely/pablito-settlement-sentinel
+- Commit: 19a5a8206c83e2366eae836289a17d1b0775a363
+- Public proof page: https://wiselyenterprisesllc.com/oobe-ace/proof
+- Public export summary: https://github.com/pwisely/pablito-settlement-sentinel/blob/main/PUBLIC_EXPORT_SUMMARY.json
+- Reviewer index: https://github.com/pwisely/pablito-settlement-sentinel/blob/main/proof/reviewer-index.md
+- Competitive scorecard: https://github.com/pwisely/pablito-settlement-sentinel/blob/main/proof/competitive-scorecard.latest.json
+- Settlement evidence bundle: https://github.com/pwisely/pablito-settlement-sentinel/blob/main/proof/settlement-evidence-bundle.latest.json
+- Ace x402 artifact: https://github.com/pwisely/pablito-settlement-sentinel/blob/main/proof/ace-x402-onchain-batch.latest.json
+- Ace service proof files: https://github.com/pwisely/pablito-settlement-sentinel/tree/main/proof
 - SAP registration evidence: 33mbTuPhn31CXNC1XAViiCHFqXZFohiUGr8uzhXrHSSkEhKdwDidV65NHEo6uCod1fa7nLgmqw557bHRgzLU9jxN
 - Atomic live-run evidence: oobe-ace-live-run-20260519T221510Z
 - Demo/walkthrough: pending approved X or video URL

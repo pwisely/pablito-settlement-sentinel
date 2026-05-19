@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T21:32:59.582Z",
+  "generatedAt": "2026-05-19T22:26:36.033Z",
   "listing": {
     "id": "66842d34-5ed4-474f-9844-dbbcfcad7ad3",
     "title": "Autonomous Agent Bounty: OOBE × Ace Data Cloud",
@@ -28,10 +28,10 @@
       "nextAction": "Refresh listing page immediately before final public submission."
     },
     "publicGithubRepository": {
-      "status": "staged-not-published",
+      "status": "published",
       "required": true,
-      "evidence": "Public export is staged with 0 red flags and 0 placeholder file(s).",
-      "nextAction": "Publish the scoped export only after explicit approval; then fill final repo URL and commit hash."
+      "evidence": "Public repository is live: https://github.com/pwisely/pablito-settlement-sentinel; commit: 19a5a8206c83e2366eae836289a17d1b0775a363.",
+      "nextAction": "Use repo URL/commit in X walkthrough and Superteam submission."
     },
     "xSubmissionPost": {
       "status": "missing-public-post",
@@ -54,16 +54,16 @@
   },
   "aceCategory": {
     "sapMainnetRegistration": {
-      "status": "missing-live-proof",
+      "status": "satisfied-live-proof",
       "required": true,
-      "evidence": "Readiness packet exists for program SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ and wallet HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj; no provider connection or transaction evidence yet.",
-      "nextAction": "Use proof/sap-mainnet-registration-approval.draft.md for the next controlled no-send provider-preview gate."
+      "evidence": "SAP registration transaction captured: 33mbTuPhn31CXNC1XAViiCHFqXZFohiUGr8uzhXrHSSkEhKdwDidV65NHEo6uCod1fa7nLgmqw557bHRgzLU9jxN.",
+      "nextAction": "Attach proof/sap-registration.live.latest.json and proof/sap-identity-status.latest.json; keep refreshing Explorer indexing snapshots."
     },
     "completeAutomatedWorkflow": {
-      "status": "partial-live-proof-needs-single-run",
+      "status": "satisfied-live-proof",
       "required": true,
-      "evidence": "Dry-run proves the shape; separate Ace service/x402 proofs exist; the atomic run plan now specifies the one request-id-scoped proof still needed.",
-      "nextAction": "Use proof/end-to-end-run-approval.draft.md after SAP preview/registration approval to capture one clean live/autonomous run."
+      "evidence": "Atomic live run captured: oobe-ace-live-run-20260519T221510Z.",
+      "nextAction": "Attach proof/end-to-end-live-run.latest.json and public deliverable hash."
     },
     "aceAccount": {
       "status": "functionally-satisfied-private-account-not-published",
@@ -72,10 +72,10 @@
       "nextAction": "Do not publish account details; cite service proof summaries only."
     },
     "x402AceFacilitatorWithSynapseRpc": {
-      "status": "partial-live-proof",
+      "status": "satisfied-three-base-proofs",
       "required": true,
-      "evidence": "Ace x402 payment artifact exists with Base transaction and order state; Synapse RPC linkage still needs clearer evidence for the exact wording.",
-      "nextAction": "Produce a final end-to-end evidence file that explains where Synapse/SAP/RPC participated, or get sponsor confirmation that Ace facilitator proof is sufficient."
+      "evidence": "Three Ace x402 Base payment proofs captured; SAP identity is registered.",
+      "nextAction": "Attach proof/ace-x402-onchain-batch.latest.json."
     },
     "threeDistinctAceServices": {
       "status": "satisfied",
@@ -142,17 +142,13 @@
       "nextAction": "State Ace Data Cloud category in the final X post and Superteam submission unless sponsor says to use another route."
     },
     "xPostMustShareGithubRepo": {
-      "status": "staged-not-published",
+      "status": "published",
       "required": true,
-      "evidence": "Public export is staged with 0 red flags and 0 placeholder file(s).",
-      "nextAction": "Publish the scoped export only after explicit approval; then fill final repo URL and commit hash."
+      "evidence": "Public repository is live: https://github.com/pwisely/pablito-settlement-sentinel; commit: 19a5a8206c83e2366eae836289a17d1b0775a363.",
+      "nextAction": "Use repo URL/commit in X walkthrough and Superteam submission."
     }
   },
   "minimalRemainingForStrongAceSubmission": [
-    "SAP mainnet registration proof.",
-    "One clean end-to-end autonomous run tying trigger, SAP/tool selection, Ace service execution, and x402 payment evidence.",
-    "Clear Synapse/SAP/RPC linkage explanation for the Ace facilitator path, or sponsor confirmation that current Ace facilitator evidence is sufficient.",
-    "Public GitHub repo from the red-flag-free export.",
     "Approved X walkthrough post with required tags/category/repo/demo.",
     "Final Superteam submission through the approved public route."
   ]
