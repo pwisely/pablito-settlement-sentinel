@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-05-19T21:32:58.826Z",
+  "overallStatus": "prep-advanced-live-completion-still-gated",
+  "readyNow": [
+    "local dry-run proof",
+    "no-sign SAP registration argument preview",
+    "SAP mainnet registration readiness/approval packet generated",
+    "read-only Synapse Explorer snapshot captured for before/after SAP registration proof",
+    "no-sign live-path rehearsal packet",
+    "atomic end-to-end live-run plan generated",
+    "Ace x402 payment artifact recorded for one order: HTTP 200, state Finished, Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243",
+    "gated Ace x402 live-payment helper installed with managed CDP signer path and approval appr_20260518022742_wg7log",
+    "reviewer-facing settlement evidence bundle ties the approved Ace x402 artifact to Ace service proofs",
+    "public-safe metadata/x402 drafts",
+    "reviewer index",
+    "risk register",
+    "category/route decision recommends Ace category and normal public Superteam route",
+    "public export release check has zero red flags",
+    "approval packet template",
+    "X/submission drafts",
+    "Ace API service proof runner captured 15 distinct services: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation"
+  ],
+  "cannotClaimYet": [
+    "SAP mainnet identity",
+    "Synapse Sentinel usage",
+    "full SAP settlement package",
+    "public GitHub repository",
+    "X walkthrough",
+    "Superteam final submission",
+    "reward/payment"
+  ],
+  "requirements": [
+    {
+      "id": "route",
+      "requirement": "Confirmed Superteam submission route",
+      "currentEvidence": "Category/route decision file recommends Ace Data Cloud category and normal public Superteam route unless sponsor/platform confirms an agent API route.",
+      "status": "recommended-awaiting-approval",
+      "nextAction": "Use proof/category-route-decision.md as the current recommendation; final external route action still needs approval.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "sap_registration",
+      "requirement": "SAP mainnet agent identity evidence",
+      "currentEvidence": "Registration args, live gate, and SAP mainnet readiness packet exist; no wallet/provider connected.",
+      "status": "ready-for-live-preview",
+      "nextAction": "Use proof/sap-mainnet-registration-readiness.latest.json and proof/sap-mainnet-registration-approval.draft.md for the controlled no-send provider preview gate.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "workflow",
+      "requirement": "Complete automated workflow from trigger to execution to payment",
+      "currentEvidence": "Deterministic dry-run exists, and the missing atomic run is now specified in proof/end-to-end-run-plan.latest.json.",
+      "status": "dry-run-ready",
+      "nextAction": "After SAP preview/registration approval, run one request-id-scoped proof tying trigger, SAP/tool selection, Ace execution, payment artifact, and deliverable hash.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "ace_services",
+      "requirement": "At least 3 distinct Ace Data Cloud services if pursuing Ace category",
+      "currentEvidence": "One Ace order has an x402 payment artifact: HTTP 200, order state Finished, Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243. GET-order evidence status: blocked by Ace HTTP 500. Distinct Ace API service proofs captured: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation. Earlier failed service-proof attempts retained for audit: flux-image-generation:404, flux-image-generation:500, gemini_chat:401, kling-video-generation:404, localization-translate:404, nano-banana-image-generation:404, openai-embeddings:504, openai_chat:401, seedream-image-generation:404, serp-google-search:400, serp_google:400, serp_google:401, short-url:404, sora-video-generation:404, sora-video-generation:500, suno-music-generation:404, veo-video-generation:404.",
+      "status": "live-proof-captured",
+      "nextAction": "Ace category service usage proof is captured. Keep the public-safe proof archives, cite the three successful services, and only run more Ace calls if the sponsor asks for paid-order evidence per service.",
+      "approvalNeeded": false
+    },
+    {
+      "id": "sentinel",
+      "requirement": "Synapse Sentinel usage if pursuing general category",
+      "currentEvidence": "Known listing link and requirement only.",
+      "status": "missing-live-proof",
+      "nextAction": "Confirm Sentinel service flow and run one legitimate call after approval.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "settlement",
+      "requirement": "Real non-wash x402/SAP settlement or Ace facilitator evidence",
+      "currentEvidence": "Ace x402 payment artifact exists with HTTP 200, payment response header present, order state Finished, and Base transaction 0x237b13bd45979444d1952325e1d5729362ece25e115929c3bd472a17a2b37243. A reviewer-facing settlement evidence bundle now ties this artifact to Ace service usage proof.",
+      "status": "partial-live-proof-bundled",
+      "nextAction": "Use proof/settlement-evidence-bundle.latest.json as the public-safe citation point, then repeat/extend only where the bounty route requires it.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "public_repo",
+      "requirement": "Public GitHub repository",
+      "currentEvidence": "Public export is staged; release check red flags: 0, placeholder files: 0.",
+      "status": "staged-red-flag-free-needs-approval",
+      "nextAction": "Create repo only after Paul approves the exact public repo action; fill final links afterward.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "x_demo",
+      "requirement": "X walkthrough tagging OOBE and Ace",
+      "currentEvidence": "Draft thread exists.",
+      "status": "ready-after-live-proof",
+      "nextAction": "Post only after live evidence links are real and public copy is approved.",
+      "approvalNeeded": true
+    },
+    {
+      "id": "submission",
+      "requirement": "Final Superteam submission",
+      "currentEvidence": "Final-shape draft exists with placeholders.",
+      "status": "blocked",
+      "nextAction": "Submit only after route, live evidence, public repo, and X post are complete and approved.",
+      "approvalNeeded": true
+    }
+  ]
+}

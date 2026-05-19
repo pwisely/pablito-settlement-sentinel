@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-05-19T21:33:00.921Z",
+  "status": "race-mode-needed-asap",
+  "premise": "This is ranked by real usage/activity. Qualifying is not enough; the strongest path is to get live, public, and legitimately active quickly.",
+  "deadline": {
+    "utc": "2026-06-03T21:59:59.999Z",
+    "daysLeftApprox": 15,
+    "note": "Refresh the live listing before final submission."
+  },
+  "currentReadiness": {
+    "competitivePercent": 73,
+    "publicExportRedFlags": 0,
+    "publicExportPlaceholderFiles": 0,
+    "aceCategory": {
+      "sapMainnetRegistration": {
+        "status": "missing-live-proof",
+        "required": true,
+        "evidence": "Readiness packet exists for program SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ and wallet HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj; no provider connection or transaction evidence yet.",
+        "nextAction": "Use proof/sap-mainnet-registration-approval.draft.md for the next controlled no-send provider-preview gate."
+      },
+      "completeAutomatedWorkflow": {
+        "status": "partial-live-proof-needs-single-run",
+        "required": true,
+        "evidence": "Dry-run proves the shape; separate Ace service/x402 proofs exist; the atomic run plan now specifies the one request-id-scoped proof still needed.",
+        "nextAction": "Use proof/end-to-end-run-approval.draft.md after SAP preview/registration approval to capture one clean live/autonomous run."
+      },
+      "aceAccount": {
+        "status": "functionally-satisfied-private-account-not-published",
+        "required": true,
+        "evidence": "Successful Ace API service proofs imply an Ace account/API credential was used; account details are intentionally private.",
+        "nextAction": "Do not publish account details; cite service proof summaries only."
+      },
+      "x402AceFacilitatorWithSynapseRpc": {
+        "status": "partial-live-proof",
+        "required": true,
+        "evidence": "Ace x402 payment artifact exists with Base transaction and order state; Synapse RPC linkage still needs clearer evidence for the exact wording.",
+        "nextAction": "Produce a final end-to-end evidence file that explains where Synapse/SAP/RPC participated, or get sponsor confirmation that Ace facilitator proof is sufficient."
+      },
+      "threeDistinctAceServices": {
+        "status": "satisfied",
+        "required": true,
+        "evidence": "Captured distinct services: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation.",
+        "nextAction": "No more Ace services needed unless sponsor asks for paid-order evidence per service."
+      }
+    }
+  },
+  "racePriorities": [
+    {
+      "id": "p0_sap_identity",
+      "urgency": "immediate",
+      "action": "Complete SAP mainnet identity proof with explorer/API snapshot.",
+      "whyItMatters": "Without SAP mainnet identity, the submission remains structurally incomplete.",
+      "approvalGate": "Wallet/provider, fee/rent cap, preview first, then separate approval before any signature or broadcast."
+    },
+    {
+      "id": "p1_atomic_run",
+      "urgency": "immediate-after-sap",
+      "action": "Capture one atomic live run with one request id from trigger through deliverable.",
+      "whyItMatters": "This converts separate evidence into the complete autonomous workflow the listing asks for.",
+      "approvalGate": "Service calls, any new payment, and any live signing/spend remain separately approved."
+    },
+    {
+      "id": "p2_public_proof",
+      "urgency": "same-day-after-run",
+      "action": "Publish the scoped repo and X walkthrough after final private-data review.",
+      "whyItMatters": "Judges need a clean public artifact and proof narrative; public visibility also helps credibility.",
+      "approvalGate": "Exact repo action, X copy, and Superteam body approval."
+    },
+    {
+      "id": "p3_legitimate_usage",
+      "urgency": "daily-until-deadline",
+      "action": "Run additional useful Ace workflows only where each run produces a real deliverable and proof bundle.",
+      "whyItMatters": "The category rewards highest real Ace usage, not a one-time minimum.",
+      "approvalGate": "Budget cap and allowed service list for each usage batch."
+    }
+  ],
+  "antiDisqualificationRules": [
+    "No artificial loops.",
+    "No circular self-payment presented as market demand.",
+    "No API spam.",
+    "No private customer/user data in public artifacts.",
+    "Each usage run should have a reason, service list, output hash, and payment/evidence reference."
+  ],
+  "recommendedCadenceAfterLiveGates": {
+    "lightBudget": "2 legitimate workflow runs/day",
+    "mediumBudget": "4 legitimate workflow runs/day",
+    "aggressiveButClean": "6 legitimate workflow runs/day only if costs stay tiny and every run has a distinct useful deliverable"
+  },
+  "nextUnblockedLocalWork": [
+    "Keep public proof page and reviewer index current.",
+    "Keep usage queue ready with public-safe input tasks.",
+    "Keep submission/X copy ready but unposted.",
+    "Re-run verify:prep after every new evidence artifact."
+  ]
+}

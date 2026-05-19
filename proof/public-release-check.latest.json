@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-05-19T22:16:33.929Z",
+  "status": "ready-for-publication-approval",
+  "exportPath": ".public-export/pablito-settlement-sentinel",
+  "scannedFileCount": 195,
+  "redFlagCount": 0,
+  "redFlags": [],
+  "placeholderFileCount": 0,
+  "placeholderFiles": [],
+  "safetyBoundary": {
+    "publishesPublicly": false,
+    "createsRepo": false,
+    "signsWallet": false,
+    "spendsFunds": false,
+    "storesSecrets": false
+  },
+  "nextAction": "Ready for explicit approval to create/publish the public repository."
+}

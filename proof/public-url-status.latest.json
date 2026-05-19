@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-05-19T22:20:44.322Z",
+  "status": "all-public-urls-readable",
+  "safety": {
+    "readOnly": true,
+    "signsWallet": false,
+    "sendsTransaction": false,
+    "spendsFunds": false,
+    "publishesPublicly": false,
+    "storesSecrets": false
+  },
+  "targets": [
+    {
+      "id": "agent_metadata",
+      "url": "https://wiselyenterprisesllc.com/oobe-ace/pablito-settlement-sentinel.metadata.json",
+      "ok": true,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "bytes": 2688,
+      "sha256": "635bd222be5bb062221d6ce1fda91358e5a725ce30374bba2833c7fcc6e741b6",
+      "latencyMs": 113,
+      "jsonSummary": {
+        "type": "object",
+        "topLevelKeys": [
+          "status",
+          "warning",
+          "generatedAt",
+          "agent",
+          "endpoints",
+          "proofBoundary",
+          "publicSafety"
+        ],
+        "status": "draft-only-not-live",
+        "warning": "Public-safe metadata draft only. This is not SAP mainnet registration evidence and not a completed bounty submission."
+      },
+      "jsonError": null
+    },
+    {
+      "id": "x402_resource",
+      "url": "https://wiselyenterprisesllc.com/.well-known/x402/pablito-settlement-sentinel.json",
+      "ok": true,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "bytes": 1691,
+      "sha256": "ef690a16b6c2d6e9a3b0d0709d7d197ab5bfae63f27d7434bde60112a6f3cbc0",
+      "latencyMs": 10,
+      "jsonSummary": {
+        "type": "object",
+        "topLevelKeys": [
+          "status",
+          "protocol",
+          "network",
+          "service",
+          "payment",
+          "headersExpectedAfterLiveEscrow",
+          "proofBoundary"
+        ],
+        "status": "draft-only-not-live",
+        "warning": null
+      },
+      "jsonError": null
+    },
+    {
+      "id": "proof_page",
+      "url": "https://wiselyenterprisesllc.com/oobe-ace/proof",
+      "ok": true,
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 7385,
+      "sha256": "9611861915d5724f2dcf5d0907ba7afdf9b9cd8f926759392dca3c3262b01674",
+      "latencyMs": 6,
+      "jsonSummary": null,
+      "jsonError": null,
+      "expectedTextPresent": true,
+      "preview": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Pablito Settlement Sentinel - OOBE x Ace Proof</title>\n  <style>\n    :root { color-scheme: ligh"
+    },
+    {
+      "id": "proof_page_html",
+      "url": "https://wiselyenterprisesllc.com/oobe-ace/oobe-ace-proof.html",
+      "ok": true,
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 7385,
+      "sha256": "9611861915d5724f2dcf5d0907ba7afdf9b9cd8f926759392dca3c3262b01674",
+      "latencyMs": 4,
+      "jsonSummary": null,
+      "jsonError": null,
+      "expectedTextPresent": true,
+      "preview": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Pablito Settlement Sentinel - OOBE x Ace Proof</title>\n  <style>\n    :root { color-scheme: ligh"
+    }
+  ],
+  "nextAction": "Public metadata endpoints are readable; proceed to SAP registration gate when approved."
+}

@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-05-19T21:33:00.345Z",
+  "status": "competitive-not-yet-winner-grade",
+  "category": "Ace Data Cloud Usage primary",
+  "premise": "This is a ranked bounty, not an equal split. Minimum requirements qualify; winner-grade proof needs real usage, clarity, autonomy, and legitimate activity.",
+  "score": {
+    "total": 29,
+    "max": 40,
+    "percent": 73
+  },
+  "dimensions": [
+    {
+      "id": "eligibility",
+      "label": "Minimum eligibility",
+      "status": "good",
+      "evidence": "Three Ace services are captured; SAP mainnet registration and atomic run remain.",
+      "upgrade": "Close SAP registration and one atomic run before public submission."
+    },
+    {
+      "id": "real_usage",
+      "label": "Real usage / non-wash proof",
+      "status": "good",
+      "evidence": "Ace x402 payment artifact plus distinct Ace API proofs exist, but they are not yet bound to one request id.",
+      "upgrade": "Capture a single end-to-end run tying one trigger to service calls, payment artifact, and deliverable hash."
+    },
+    {
+      "id": "autonomy_story",
+      "label": "Autonomy story",
+      "status": "partial",
+      "evidence": "Dry-run and atomic-run plan exist; final live autonomous run is still missing.",
+      "upgrade": "Show trigger, preflight, tool selection, execution, payment, and deliverable with minimal/no manual intervention during the run."
+    },
+    {
+      "id": "technical_depth",
+      "label": "Technical depth",
+      "status": "good",
+      "evidence": "SAP SDK surfaces are inspected, readiness/approval gates are generated, public metadata and x402 draft URLs exist.",
+      "upgrade": "Add post-registration Explorer proof and optional Sentinel/Synapse proof only if cheap and clean."
+    },
+    {
+      "id": "api_breadth",
+      "label": "API/service breadth",
+      "status": "strong",
+      "evidence": "Distinct Ace services captured: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation.",
+      "upgrade": "Add one or two more distinct Ace services only if they support the same useful workflow, not as random volume."
+    },
+    {
+      "id": "judge_readability",
+      "label": "Judge readability",
+      "status": "good",
+      "evidence": "Public export has zero red flags, reviewer index, proof bundle, and demo page.",
+      "upgrade": "Upgrade the demo page to show a timeline, exact proof files, remaining boundaries, and concise prize-category positioning."
+    },
+    {
+      "id": "distribution",
+      "label": "Public demo/distribution",
+      "status": "weak",
+      "evidence": "X walkthrough draft exists but no public repo or post yet.",
+      "upgrade": "Publish scoped repo and a strong X walkthrough only after final proof exists and copy is approved."
+    },
+    {
+      "id": "competitive_volume",
+      "label": "Competitive legitimate volume",
+      "status": "partial",
+      "evidence": "One paid Ace x402 artifact and three Ace API proof calls exist; not enough to assume first/second place.",
+      "upgrade": "Run a few additional legitimate workflow executions if they are cheap, useful, and tied to distinct deliverables; avoid artificial loops."
+    }
+  ],
+  "topThreeUpgrades": [
+    "Complete SAP mainnet registration proof and post-registration Explorer/API snapshot.",
+    "Capture one atomic live run with one request id tying trigger, SAP/tool choice, Ace service calls, payment evidence, and deliverable hash.",
+    "Upgrade public demo/X walkthrough to explain the system in 60 seconds and cite proof files without overclaiming."
+  ],
+  "volumeGuidance": {
+    "do": [
+      "Use more Ace services only when they make the workflow better.",
+      "Prefer repeated legitimate customer-like tasks with unique deliverables and public-safe outputs.",
+      "Record cost, request id, service id, reason, output hash, and payment proof every time."
+    ],
+    "avoid": [
+      "API spam",
+      "circular payments",
+      "artificial volume",
+      "random API breadth with no user-visible reason"
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "generatedAt": "2026-05-19T21:32:53.956Z",
+  "status": "dry-run-only-not-bounty-complete",
+  "warning": "This artifact is a deterministic local proof scaffold. It does not claim live SAP registration, live Ace Data Cloud usage, wallet signing, x402 settlement, payment volume, public posting, or Superteam submission.",
+  "name": "Pablito Settlement Sentinel",
+  "categoryFit": {
+    "general": "Workflow models SAP discovery + AI capability + settlement proof path; live general category still needs Synapse Sentinel usage once.",
+    "ace": "Dry-run still models one local Ace-style service, but live Ace usage proof is captured separately for: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation."
+  },
+  "sdkInterfaceEvidence": {
+    "package": "@oobe-protocol-labs/synapse-sap-sdk",
+    "version": "0.17.0",
+    "inspectedVia": "npm view + npm pack --ignore-scripts + dist/esm/*.d.ts",
+    "mutatingSdkCallsNotUsed": [
+      "SapClient.sendTransaction",
+      "client.agent.register",
+      "client.x402.preparePayment",
+      "client.x402.settle",
+      "client.escrowV2.create",
+      "client.escrowV2.deposit"
+    ]
+  },
+  "mockedVsLive": {
+    "mocked": [
+      "SAP mainnet discovery result",
+      "Ace Data Cloud AI service response",
+      "x402 payment context/headers",
+      "settlement transaction signature"
+    ],
+    "liveRequired": [
+      "Registered SAP mainnet agent profile",
+      "Synapse Sentinel call if pursuing general category",
+      "Three distinct Ace Data Cloud service calls if pursuing Ace category; cite archived live proof files when present",
+      "Non-wash x402/Synapse settlement proof",
+      "Public GitHub repo and X demo post after approval"
+    ]
+  },
+  "safety": {
+    "spendsFunds": false,
+    "signsWallet": false,
+    "connectsAccount": false,
+    "publishesPublicly": false,
+    "artificialVolume": false,
+    "importsSapSdk": false,
+    "networkMutation": false
+  },
+  "workflow": {
+    "trigger": {
+      "id": "req_oobe_ace_dry_run_001",
+      "source": "local-demo-trigger",
+      "workflowPain": "A small operator loses leads because form submissions, first replies, and follow-up reminders are handled manually.",
+      "requestedDeliverable": "Classify the workflow leak and suggest one safe automation step."
+    },
+    "sapRegistrationArgsDraft": {
+      "name": "Pablito Settlement Sentinel",
+      "description": "Autonomous workflow sentinel: discovers workflow-analysis tools, executes a bounded AI classification task, and produces x402/SAP settlement proof. Demo-safe; no private data.",
+      "capabilities": [
+        {
+          "id": "workflow:classify",
+          "description": "Classify a small business workflow bottleneck and return one automation-ready next step.",
+          "protocolId": "sap",
+          "version": "0.1.0"
+        },
+        {
+          "id": "x402:settlement-proof",
+          "description": "Create a public-safe settlement proof object for a completed agent workflow.",
+          "protocolId": "x402",
+          "version": "0.1.0"
+        }
+      ],
+      "pricing": [
+        {
+          "tierId": "demo",
+          "pricePerCall": "1000",
+          "minPricePerCall": null,
+          "maxPricePerCall": null,
+          "rateLimit": 60,
+          "maxCallsPerSession": 100,
+          "burstLimit": null,
+          "tokenType": {
+            "sol": {}
+          },
+          "tokenMint": null,
+          "tokenDecimals": 9,
+          "settlementMode": {
+            "x402": {}
+          },
+          "minEscrowDeposit": null,
+          "batchIntervalSec": null,
+          "volumeCurve": null
+        }
+      ],
+      "protocols": [
+        "SAP",
+        "x402"
+      ],
+      "agentId": "did:sap:pablito-settlement-sentinel",
+      "agentUri": "https://wiselyenterprisesllc.com/oobe-ace/pablito-settlement-sentinel.metadata.json",
+      "x402Endpoint": "https://wiselyenterprisesllc.com/.well-known/x402/pablito-settlement-sentinel.json"
+    },
+    "sapDiscoveryModel": {
+      "sdkModel": "DiscoveryRegistry.findAgentsByCapability + getAgentProfile (mocked)",
+      "liveEquivalent": "discovery.findAgentsByCapability(\"workflow:classify\")",
+      "mocked": true,
+      "query": {
+        "capabilityId": "workflow:classify",
+        "protocolId": "SAP"
+      },
+      "selectedAgent": {
+        "wallet": "HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj",
+        "agentPda": "agentPda_97dc725dc1176bf402547119c9283929",
+        "name": "Pablito Settlement Sentinel",
+        "protocols": [
+          "SAP",
+          "x402"
+        ],
+        "hasX402": true,
+        "capability": {
+          "id": "workflow:classify",
+          "description": "Classify a small business workflow bottleneck and return one automation-ready next step.",
+          "protocolId": "sap",
+          "version": "0.1.0"
+        },
+        "pricingTier": {
+          "tierId": "demo",
+          "pricePerCall": "1000",
+          "minPricePerCall": null,
+          "maxPricePerCall": null,
+          "rateLimit": 60,
+          "maxCallsPerSession": 100,
+          "burstLimit": null,
+          "tokenType": {
+            "sol": {}
+          },
+          "tokenMint": null,
+          "tokenDecimals": 9,
+          "settlementMode": {
+            "x402": {}
+          },
+          "minEscrowDeposit": null,
+          "batchIntervalSec": null,
+          "volumeCurve": null
+        },
+        "reputation": {
+          "source": "fixture-only",
+          "totalCalls": 0,
+          "averageRating": null
+        }
+      }
+    },
+    "aiServiceCallModel": {
+      "service": "Ace Data Cloud service placeholder #1: workflow classification",
+      "mocked": true,
+      "model": "local-rule-fixture-not-Ace-live",
+      "category": "lead-follow-up",
+      "bottleneck": "The first response and second touch are not owned by a timed checkpoint.",
+      "recommendedAction": "Create one intake queue with a 15-minute first-reply target and an automatic next-day reminder for every unclosed lead.",
+      "publicDeliverable": {
+        "title": "Automation leak: lead-follow-up",
+        "summary": "The first response and second touch are not owned by a timed checkpoint.",
+        "safeNextStep": "Create one intake queue with a 15-minute first-reply target and an automatic next-day reminder for every unclosed lead.",
+        "excludedData": [
+          "private customer details",
+          "credentials",
+          "payment/account identifiers",
+          "internal OpenClaw runtime details"
+        ]
+      }
+    },
+    "x402CostEstimateModel": {
+      "sdkModel": "X402Registry.calculateCost (pure equivalent, mocked locally)",
+      "mocked": true,
+      "calls": 1,
+      "pricePerCall": "1000",
+      "totalCost": "1000",
+      "tokenSmallestUnit": "lamports-for-SOL-placeholder"
+    },
+    "x402HeadersModel": {
+      "sdkModel": "X402Registry.buildPaymentHeaders(PaymentContext)",
+      "mocked": true,
+      "headers": {
+        "X-Payment-Protocol": "SAP-x402",
+        "X-Payment-Escrow": "escrowPda_60922c2c1f2bbf0a2b987ec3fe3656ed",
+        "X-Payment-Agent": "agentPda_97dc725dc1176bf402547119c9283929",
+        "X-Payment-Depositor": "depositor_7516fb80a960a372402a1dbe693d7b9e",
+        "X-Payment-MaxCalls": "1",
+        "X-Payment-PricePerCall": "1000",
+        "X-Payment-Program": "SAP_PROGRAM_ID_FROM_SDK_CONSTANTS_NOT_QUERIED_IN_DRY_RUN",
+        "X-Payment-Network": "solana:mainnet-beta"
+      }
+    },
+    "settlementProofModel": {
+      "requestId": "req_oobe_ace_dry_run_001",
+      "agentWallet": "HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj",
+      "agentPda": "agentPda_97dc725dc1176bf402547119c9283929",
+      "capabilityId": "workflow:classify",
+      "callsServed": 1,
+      "amountDueSmallestUnit": "1000",
+      "paymentProtocol": "SAP-x402",
+      "settlementTxSignature": null,
+      "escrowPda": "escrowPda_60922c2c1f2bbf0a2b987ec3fe3656ed",
+      "deliverableHash": "60fa08456def58b6c2f5158fa11fbeaa7b0f79bbfa4509f788be18d2bdebf477"
+    },
+    "publicDeliverable": {
+      "title": "Pablito Settlement Sentinel dry-run proof",
+      "trigger": {
+        "source": "local-demo-trigger",
+        "requestedDeliverable": "Classify the workflow leak and suggest one safe automation step."
+      },
+      "sapDiscoveryModel": {
+        "selectedAgent": "Pablito Settlement Sentinel",
+        "selectedCapability": "workflow:classify",
+        "note": "Modeled from SAP SDK discovery interfaces; no mainnet query executed."
+      },
+      "aiServiceCallModel": {
+        "service": "Ace Data Cloud service placeholder #1: workflow classification",
+        "note": "Local deterministic fixture; not an Ace Data Cloud live call.",
+        "output": {
+          "title": "Automation leak: lead-follow-up",
+          "summary": "The first response and second touch are not owned by a timed checkpoint.",
+          "safeNextStep": "Create one intake queue with a 15-minute first-reply target and an automatic next-day reminder for every unclosed lead.",
+          "excludedData": [
+            "private customer details",
+            "credentials",
+            "payment/account identifiers",
+            "internal OpenClaw runtime details"
+          ]
+        }
+      },
+      "settlementProofModel": {
+        "requestId": "req_oobe_ace_dry_run_001",
+        "agentWallet": "HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj",
+        "agentPda": "agentPda_97dc725dc1176bf402547119c9283929",
+        "capabilityId": "workflow:classify",
+        "callsServed": 1,
+        "amountDueSmallestUnit": "1000",
+        "paymentProtocol": "SAP-x402",
+        "settlementTxSignature": null,
+        "escrowPda": "escrowPda_60922c2c1f2bbf0a2b987ec3fe3656ed",
+        "deliverableHash": "60fa08456def58b6c2f5158fa11fbeaa7b0f79bbfa4509f788be18d2bdebf477"
+      },
+      "publicSafety": {
+        "containsPrivateData": false,
+        "containsSecrets": false,
+        "claimsLivePayment": false,
+        "claimsBountyValidVolume": false
+      }
+    }
+  },
+  "liveProofStillRequired": [
+    "Confirmed Superteam submission route",
+    "SAP mainnet registration proof",
+    "Real Ace Data Cloud service usage proof if pursuing Ace category",
+    "Synapse Sentinel usage proof if pursuing general category",
+    "Non-wash x402/SAP settlement proof",
+    "Approved public GitHub repo",
+    "Approved X walkthrough/demo post",
+    "Approved final Superteam submission"
+  ]
+}

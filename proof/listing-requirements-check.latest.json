@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-05-19T21:32:59.582Z",
+  "listing": {
+    "id": "66842d34-5ed4-474f-9844-dbbcfcad7ad3",
+    "title": "Autonomous Agent Bounty: OOBE × Ace Data Cloud",
+    "status": "OPEN",
+    "deadline": "2026-06-03T21:59:59.999Z",
+    "rewardAmount": 2400,
+    "token": "USDC",
+    "submissionsSeenOnLocalSnapshot": 3
+  },
+  "overallVerdict": "not-yet-submission-complete",
+  "highestExpectedValuePath": "Ace Data Cloud category primary; optional Sentinel bonus only if cheap and quick.",
+  "maxPayoutStrategy": {
+    "recommendation": "Optimize for first place in Ace Data Cloud category; add Sentinel/SAP bonus proof only if it is fast and does not delay the Ace submission.",
+    "rationale": [
+      "Both listed categories have the same prize shape: 1st 700 USDC, 2nd 500 USDC.",
+      "The listing says a participant can win in only one category, so doing both does not double the payout.",
+      "Ace category is strongest because three Ace services and one Ace x402 payment artifact are already captured.",
+      "General category still needs escrow volume and Sentinel proof, which are heavier and less complete."
+    ]
+  },
+  "commonRequirements": {
+    "listingOpen": {
+      "status": "satisfied-captured",
+      "required": true,
+      "evidence": "Captured listing status: OPEN; deadline: 2026-06-03T21:59:59.999Z. Live page should be checked again before final submit.",
+      "nextAction": "Refresh listing page immediately before final public submission."
+    },
+    "publicGithubRepository": {
+      "status": "staged-not-published",
+      "required": true,
+      "evidence": "Public export is staged with 0 red flags and 0 placeholder file(s).",
+      "nextAction": "Publish the scoped export only after explicit approval; then fill final repo URL and commit hash."
+    },
+    "xSubmissionPost": {
+      "status": "missing-public-post",
+      "required": true,
+      "evidence": "X walkthrough draft exists, but no public post has been made.",
+      "nextAction": "After public repo exists, approve and post walkthrough tagging @OOBEonSol and @AceDataCloud."
+    },
+    "demoWalkthrough": {
+      "status": "draft-ready-needs-public-link",
+      "required": true,
+      "evidence": "HTML proof page and X walkthrough draft exist in staged export.",
+      "nextAction": "Publish repo and use the X thread/video/walkthrough to show discovery, service use, execution, payment, and autonomy."
+    },
+    "categoryDeclared": {
+      "status": "recommended-not-final",
+      "required": true,
+      "evidence": "Recommendation exists: Ace Data Cloud category primary.",
+      "nextAction": "State Ace Data Cloud category in the final X post and Superteam submission unless sponsor says to use another route."
+    }
+  },
+  "aceCategory": {
+    "sapMainnetRegistration": {
+      "status": "missing-live-proof",
+      "required": true,
+      "evidence": "Readiness packet exists for program SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ and wallet HE9MYDzoLAgnwbRXbiWRGGvoE2QE9LqKdQGJhNLPxtVj; no provider connection or transaction evidence yet.",
+      "nextAction": "Use proof/sap-mainnet-registration-approval.draft.md for the next controlled no-send provider-preview gate."
+    },
+    "completeAutomatedWorkflow": {
+      "status": "partial-live-proof-needs-single-run",
+      "required": true,
+      "evidence": "Dry-run proves the shape; separate Ace service/x402 proofs exist; the atomic run plan now specifies the one request-id-scoped proof still needed.",
+      "nextAction": "Use proof/end-to-end-run-approval.draft.md after SAP preview/registration approval to capture one clean live/autonomous run."
+    },
+    "aceAccount": {
+      "status": "functionally-satisfied-private-account-not-published",
+      "required": true,
+      "evidence": "Successful Ace API service proofs imply an Ace account/API credential was used; account details are intentionally private.",
+      "nextAction": "Do not publish account details; cite service proof summaries only."
+    },
+    "x402AceFacilitatorWithSynapseRpc": {
+      "status": "partial-live-proof",
+      "required": true,
+      "evidence": "Ace x402 payment artifact exists with Base transaction and order state; Synapse RPC linkage still needs clearer evidence for the exact wording.",
+      "nextAction": "Produce a final end-to-end evidence file that explains where Synapse/SAP/RPC participated, or get sponsor confirmation that Ace facilitator proof is sufficient."
+    },
+    "threeDistinctAceServices": {
+      "status": "satisfied",
+      "required": true,
+      "evidence": "Captured distinct services: gemini_chat, kling-video-generation, localization-translate, midjourney-generation, nano-banana-image-generation, openai-chat-completions, openai-embeddings, openai-responses, openai_chat, seedream-image-generation, serp-google-search, serp_google, short-url, suno-music-generation, veo-video-generation.",
+      "nextAction": "No more Ace services needed unless sponsor asks for paid-order evidence per service."
+    }
+  },
+  "generalCategory": {
+    "sapMainnetRegistration": {
+      "status": "missing-live-proof",
+      "required": true,
+      "evidence": "No-sign SAP registration plan exists; no mainnet registration proof yet.",
+      "nextAction": "Same SAP registration requirement as Ace category."
+    },
+    "completeAutomatedWorkflow": {
+      "status": "partial-live-proof-needs-single-run",
+      "required": true,
+      "evidence": "Dry-run exists; live end-to-end run remains missing.",
+      "nextAction": "Capture one clean trigger -> execution -> payment workflow."
+    },
+    "escrowWithSynapseRpc": {
+      "status": "missing-live-proof",
+      "required": true,
+      "evidence": "Current live payment artifact is Ace x402 facilitator/Base USDC, not SAP on-chain escrow volume.",
+      "nextAction": "Only pursue if sponsor says this is necessary or if a cheap, legitimate escrow path is confirmed."
+    },
+    "aiCapability": {
+      "status": "satisfied-for-ace-partial-for-general",
+      "required": true,
+      "evidence": "Ace OpenAI/Gemini/SERP proof shows AI/data capability; general route still needs SAP/Sentinel context.",
+      "nextAction": "For general route, tie AI capability to SAP/Sentinel workflow evidence."
+    },
+    "synapseSentinel": {
+      "status": "missing-live-proof",
+      "required": true,
+      "evidence": "Synapse Sentinel route notes exist, but no legitimate Sentinel service call has been captured.",
+      "nextAction": "Capture one Sentinel usage proof only if quick/cheap/officially identifiable."
+    }
+  },
+  "submissionPackage": {
+    "xPostMustIncludeShortDemo": {
+      "status": "draft-ready-needs-public-link",
+      "required": true,
+      "evidence": "HTML proof page and X walkthrough draft exist in staged export.",
+      "nextAction": "Publish repo and use the X thread/video/walkthrough to show discovery, service use, execution, payment, and autonomy."
+    },
+    "xPostMustTagOobeAndAce": {
+      "status": "draft-ready-not-posted",
+      "required": true,
+      "evidence": "X walkthrough draft includes the needed structure; final post still needs real public links.",
+      "nextAction": "Approve exact X text after public repo exists."
+    },
+    "xPostMustExplainAgentProblem": {
+      "status": "draft-ready-not-posted",
+      "required": true,
+      "evidence": "Draft explains Pablito Settlement Sentinel and the workflow leak/problem.",
+      "nextAction": "Review final text before posting."
+    },
+    "xPostMustStateCategory": {
+      "status": "recommended-not-final",
+      "required": true,
+      "evidence": "Recommendation exists: Ace Data Cloud category primary.",
+      "nextAction": "State Ace Data Cloud category in the final X post and Superteam submission unless sponsor says to use another route."
+    },
+    "xPostMustShareGithubRepo": {
+      "status": "staged-not-published",
+      "required": true,
+      "evidence": "Public export is staged with 0 red flags and 0 placeholder file(s).",
+      "nextAction": "Publish the scoped export only after explicit approval; then fill final repo URL and commit hash."
+    }
+  },
+  "minimalRemainingForStrongAceSubmission": [
+    "SAP mainnet registration proof.",
+    "One clean end-to-end autonomous run tying trigger, SAP/tool selection, Ace service execution, and x402 payment evidence.",
+    "Clear Synapse/SAP/RPC linkage explanation for the Ace facilitator path, or sponsor confirmation that current Ace facilitator evidence is sufficient.",
+    "Public GitHub repo from the red-flag-free export.",
+    "Approved X walkthrough post with required tags/category/repo/demo.",
+    "Final Superteam submission through the approved public route."
+  ]
+}

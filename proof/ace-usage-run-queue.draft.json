@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-05-19T21:33:01.533Z",
+  "status": "draft-queue-not-executed",
+  "note": "These are candidate legitimate usage runs. They do not authorize service calls or spending.",
+  "nextBestBatch": [
+    {
+      "order": 1,
+      "id": "lead_handoff_audit",
+      "workflowNeed": "Find and summarize where a small service business loses inbound leads.",
+      "services": [
+        "serp_google",
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Generic lead form and response-delay scenario. No real customer data.",
+      "deliverable": "One-page handoff leak diagnosis and automation checkpoint.",
+      "evidenceFilePattern": "proof/ace-usage-run.lead_handoff_audit.YYYYMMDDTHHMMSSZ.json"
+    },
+    {
+      "order": 2,
+      "id": "contractor_followup_gap",
+      "workflowNeed": "Research common contractor follow-up gaps and convert them into a paid micro-audit angle.",
+      "services": [
+        "serp_google",
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Public search terms about contractor lead follow-up and generic workflow notes.",
+      "deliverable": "Micro-offer wedge, proof points, and buyer objections.",
+      "evidenceFilePattern": "proof/ace-usage-run.contractor_followup_gap.YYYYMMDDTHHMMSSZ.json"
+    },
+    {
+      "order": 3,
+      "id": "local_dispatch_intake",
+      "workflowNeed": "Turn a messy dispatch intake pattern into a structured triage checklist.",
+      "services": [
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Synthetic dispatch scenario with no company/customer identifiers.",
+      "deliverable": "Dispatch intake triage checklist and escalation rule.",
+      "evidenceFilePattern": "proof/ace-usage-run.local_dispatch_intake.YYYYMMDDTHHMMSSZ.json"
+    },
+    {
+      "order": 4,
+      "id": "agent_payment_explainer",
+      "workflowNeed": "Explain x402/SAP payment proof to a nontechnical buyer.",
+      "services": [
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Public bounty context and no private account data.",
+      "deliverable": "Plain-English payment proof explainer.",
+      "evidenceFilePattern": "proof/ace-usage-run.agent_payment_explainer.YYYYMMDDTHHMMSSZ.json"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "workflow_roi_estimator",
+      "workflowNeed": "Estimate ROI of reducing first-response time in a generic small business.",
+      "services": [
+        "serp_google",
+        "openai_chat"
+      ],
+      "publicSafeInput": "Generic assumptions and public search context only.",
+      "deliverable": "ROI sketch with assumptions and caveats."
+    },
+    {
+      "id": "competitor_proof_scan",
+      "workflowNeed": "Scan public examples of AI agent workflow demos and identify what judges can verify quickly.",
+      "services": [
+        "serp_google",
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Public web search only.",
+      "deliverable": "Judge-readability checklist for our own proof package."
+    },
+    {
+      "id": "public_faq_generator",
+      "workflowNeed": "Generate a public FAQ for Pablito Settlement Sentinel without overclaims.",
+      "services": [
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Current proof files and public-safe project summary.",
+      "deliverable": "FAQ with proof boundaries and no reward claims."
+    },
+    {
+      "id": "usage_receipt_normalizer",
+      "workflowNeed": "Convert raw proof artifacts into a concise reviewer receipt.",
+      "services": [
+        "openai_chat",
+        "gemini_chat"
+      ],
+      "publicSafeInput": "Public-safe proof summaries only.",
+      "deliverable": "Reviewer receipt with service ids, timestamps, and hashes."
+    }
+  ]
+}

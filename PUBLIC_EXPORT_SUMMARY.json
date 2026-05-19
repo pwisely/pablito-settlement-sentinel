@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-05-19T22:20:54.287Z",
+  "status": "public-repo-export-staged-not-published",
+  "exportPath": ".public-export/pablito-settlement-sentinel",
+  "copiedCount": 195,
+  "skippedCount": 0,
+  "skipped": [],
+  "safetyBoundary": {
+    "publishesPublicly": false,
+    "createsRepo": false,
+    "signsWallet": false,
+    "spendsFunds": false,
+    "storesSecrets": false
+  },
+  "nextExternalStep": "Create public GitHub repository only after final private-data review and explicit approval."
+}

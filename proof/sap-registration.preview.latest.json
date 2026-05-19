@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-05-19T21:32:56.689Z",
+  "status": "preview-only-no-sign-no-send",
+  "bountyValidity": "not live bounty proof; this is only an argument and gate preview",
+  "safety": {
+    "signsWallet": false,
+    "sendsTransaction": false,
+    "connectsWallet": false,
+    "spendsFunds": false,
+    "mutatesNetwork": false,
+    "importsLiveSdk": false
+  },
+  "sdkInterfaceEvidence": {
+    "package": "@oobe-protocol-labs/synapse-sap-sdk",
+    "version": "0.17.0",
+    "inspectedVia": "npm view + npm pack --ignore-scripts + dist/esm/*.d.ts",
+    "mutatingSdkCallsNotUsed": [
+      "SapClient.sendTransaction",
+      "client.agent.register",
+      "client.x402.preparePayment",
+      "client.x402.settle",
+      "client.escrowV2.create",
+      "client.escrowV2.deposit"
+    ]
+  },
+  "network": "solana:mainnet-beta",
+  "manifestPath": "agent.manifest.draft.json",
+  "liveSdkCallShape": [
+    "SapClient.from(provider)",
+    "client.agent.register with registerAgentArgs"
+  ],
+  "registerAgentArgs": {
+    "name": "Pablito Settlement Sentinel",
+    "description": "Autonomous workflow sentinel: discovers workflow-analysis tools, executes a bounded AI classification task, and produces x402/SAP settlement proof. Demo-safe; no private data.",
+    "capabilities": [
+      {
+        "id": "workflow:classify",
+        "description": "Classify a small business workflow bottleneck and return one automation-ready next step.",
+        "protocolId": "sap",
+        "version": "0.1.0"
+      },
+      {
+        "id": "x402:settlement-proof",
+        "description": "Create a public-safe settlement proof object for a completed agent workflow.",
+        "protocolId": "x402",
+        "version": "0.1.0"
+      }
+    ],
+    "pricing": [
+      {
+        "tierId": "demo",
+        "pricePerCall": "1000",
+        "minPricePerCall": null,
+        "maxPricePerCall": null,
+        "rateLimit": 60,
+        "maxCallsPerSession": 100,
+        "burstLimit": null,
+        "tokenType": {
+          "sol": {}
+        },
+        "tokenMint": null,
+        "tokenDecimals": 9,
+        "settlementMode": {
+          "x402": {}
+        },
+        "minEscrowDeposit": null,
+        "batchIntervalSec": null,
+        "volumeCurve": null
+      }
+    ],
+    "protocols": [
+      "SAP",
+      "x402"
+    ],
+    "agentId": "did:sap:pablito-settlement-sentinel",
+    "agentUri": "https://wiselyenterprisesllc.com/oobe-ace/pablito-settlement-sentinel.metadata.json",
+    "x402Endpoint": "https://wiselyenterprisesllc.com/.well-known/x402/pablito-settlement-sentinel.json"
+  },
+  "blockersBeforeLiveRegistration": [],
+  "exactPreviewCommand": "npm run proof:sap-preview",
+  "nextApprovalNeeded": {
+    "action": "Install/use pinned SDK in isolated workspace and request wallet transaction preview only",
+    "approvalReason": "Any real provider/wallet connection or transaction build may expose signer prompts or fees",
+    "hardStop": "Stop before signing or sending. No public claim from this preview."
+  }
+}
